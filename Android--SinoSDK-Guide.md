@@ -1,14 +1,13 @@
 # 1. SinoSDK说明
 SinoSDK 是三诺生物传感股份有限公司的蓝牙血糖仪连接的SDK。
 
-1.1 文件说明
+## 1.1 文件说明
 
 SinoSDK 主要是通过SinoSDK.framework方式进行集成。
 
-1.2 支持iOS版本
+## 1.2 手机设备的Android系统版本和蓝牙版本要求
+安稳+air版，需要SinoSDK 支持android 4.3及以上操作系统，支持蓝牙4.0，支持ble
+蓝牙WL-1血糖仪（微信版）,需要SinoSDK 支持android 4.0及以上操作系统，支持蓝牙3.0
+蓝牙WL-1血糖仪（直连版），需要SinoSDK 支持android 4.0及以上操作系统，支持蓝牙3.0
 
-SinoSDK 支持iOS7.0以上操作系统。
-
-1.3 支持蓝牙版本
-
-SinoSDK 支持蓝牙4.0以上蓝牙。
+# 2. 使用步骤
